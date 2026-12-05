@@ -11,5 +11,5 @@ spec:
     tier: web
   ports:
   - protocol: TCP
-    port: 80 #service-port
+    port: t
     targetPort: {{ .Values.configmap.port }} #target-port

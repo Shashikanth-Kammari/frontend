@@ -3,3 +3,5 @@ deployment:
   replicas: 2
 configmap:
   port: 8080
+ports:
+  port:  80
