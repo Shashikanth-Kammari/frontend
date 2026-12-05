@@ -11,5 +11,5 @@ spec:
     tier: web
   ports:
   - protocol: TCP
-    port: t
+    port: {{ .Values.ports.port }}
     targetPort: {{ .Values.configmap.port }} #target-port
