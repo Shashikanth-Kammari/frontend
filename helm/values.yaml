@@ -1,5 +1,5 @@
 deployment:
   imageVersion: IMAGE_VERSION
-  replicas: 3
+  replicas: 2
 configmap:
   port: 8080
